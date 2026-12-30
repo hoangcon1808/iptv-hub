@@ -7,16 +7,16 @@
   {
     "label": "1080p / Full HD",
     "value": "1080p",
-    "count": 3542
+    "count": 3417
   },
   {
     "label": "720p / HD",
     "value": "720p",
-    "count": 2706
+    "count": 2662
   },
   {
     "label": "Unknown Quality",
     "value": "Unknown",
-    "count": 1352
+    "count": 1336
   }
 ]
